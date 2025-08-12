@@ -1,0 +1,4472 @@
+[
+  {
+    "model": "price_list.pricelist",
+    "pk": 1625,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 36,
+      "repair_type": 12,
+      "price": "658.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1631,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 36,
+      "repair_type": 8,
+      "price": "118.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1637,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 36,
+      "repair_type": 1,
+      "price": "200.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1643,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 37,
+      "repair_type": 12,
+      "price": "154.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1649,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 37,
+      "repair_type": 8,
+      "price": "118.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1655,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 37,
+      "repair_type": 1,
+      "price": "200.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1661,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 38,
+      "repair_type": 12,
+      "price": "382.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1667,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 38,
+      "repair_type": 8,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1673,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 38,
+      "repair_type": 1,
+      "price": "200.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1679,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 39,
+      "repair_type": 12,
+      "price": "130.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1685,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 39,
+      "repair_type": 8,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1691,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 39,
+      "repair_type": 1,
+      "price": "200.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1697,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 40,
+      "repair_type": 12,
+      "price": "646.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1703,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 40,
+      "repair_type": 8,
+      "price": "118.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1709,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 40,
+      "repair_type": 1,
+      "price": "200.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1715,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 41,
+      "repair_type": 12,
+      "price": "154.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1721,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 41,
+      "repair_type": 8,
+      "price": "118.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1727,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 41,
+      "repair_type": 1,
+      "price": "200.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1733,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 42,
+      "repair_type": 12,
+      "price": "382.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1739,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 42,
+      "repair_type": 8,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1745,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 42,
+      "repair_type": 1,
+      "price": "200.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1751,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 43,
+      "repair_type": 12,
+      "price": "130.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1757,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 43,
+      "repair_type": 8,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1763,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 43,
+      "repair_type": 1,
+      "price": "200.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1769,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 44,
+      "repair_type": 12,
+      "price": "670.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1775,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 44,
+      "repair_type": 8,
+      "price": "118.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1781,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 44,
+      "repair_type": 1,
+      "price": "200.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1787,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 44,
+      "repair_type": 11,
+      "price": "249.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1793,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 45,
+      "repair_type": 12,
+      "price": "178.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1799,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 45,
+      "repair_type": 8,
+      "price": "118.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1805,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 45,
+      "repair_type": 1,
+      "price": "200.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1811,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 45,
+      "repair_type": 11,
+      "price": "249.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1817,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 46,
+      "repair_type": 12,
+      "price": "418.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1823,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 46,
+      "repair_type": 8,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1829,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 46,
+      "repair_type": 1,
+      "price": "200.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1835,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 46,
+      "repair_type": 11,
+      "price": "249.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1841,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 47,
+      "repair_type": 12,
+      "price": "118.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1847,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 47,
+      "repair_type": 8,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1853,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 47,
+      "repair_type": 1,
+      "price": "200.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1859,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 47,
+      "repair_type": 11,
+      "price": "249.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1865,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 48,
+      "repair_type": 12,
+      "price": "658.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1871,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 48,
+      "repair_type": 8,
+      "price": "118.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1877,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 48,
+      "repair_type": 1,
+      "price": "200.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1883,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 48,
+      "repair_type": 11,
+      "price": "249.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1889,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 49,
+      "repair_type": 12,
+      "price": "178.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1895,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 49,
+      "repair_type": 8,
+      "price": "118.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1901,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 49,
+      "repair_type": 1,
+      "price": "200.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1907,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 49,
+      "repair_type": 11,
+      "price": "249.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1913,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 50,
+      "repair_type": 12,
+      "price": "418.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1919,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 50,
+      "repair_type": 8,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1925,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 50,
+      "repair_type": 1,
+      "price": "200.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1931,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 50,
+      "repair_type": 11,
+      "price": "249.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1937,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 51,
+      "repair_type": 12,
+      "price": "118.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1943,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 51,
+      "repair_type": 8,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1949,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 51,
+      "repair_type": 1,
+      "price": "200.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1955,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 51,
+      "repair_type": 11,
+      "price": "249.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1961,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 52,
+      "repair_type": 12,
+      "price": "310.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1967,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 52,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1973,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 52,
+      "repair_type": 10,
+      "price": "338.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1979,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 52,
+      "repair_type": 1,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1985,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 52,
+      "repair_type": 11,
+      "price": "139.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1991,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 53,
+      "repair_type": 12,
+      "price": "238.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 1997,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 53,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2003,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 53,
+      "repair_type": 10,
+      "price": "288.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2009,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 53,
+      "repair_type": 1,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2015,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 53,
+      "repair_type": 11,
+      "price": "139.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2021,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 54,
+      "repair_type": 12,
+      "price": "208.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2027,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 54,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2033,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 54,
+      "repair_type": 10,
+      "price": "240.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2039,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 54,
+      "repair_type": 1,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2045,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 54,
+      "repair_type": 11,
+      "price": "139.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2051,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 55,
+      "repair_type": 12,
+      "price": "310.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2057,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 55,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2063,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 55,
+      "repair_type": 10,
+      "price": "338.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2069,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 55,
+      "repair_type": 1,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2075,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 55,
+      "repair_type": 11,
+      "price": "129.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2081,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 56,
+      "repair_type": 12,
+      "price": "238.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2087,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 56,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2093,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 56,
+      "repair_type": 10,
+      "price": "288.7",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2099,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 56,
+      "repair_type": 1,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2105,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 56,
+      "repair_type": 11,
+      "price": "129.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2111,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 57,
+      "repair_type": 12,
+      "price": "118.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2117,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 57,
+      "repair_type": 10,
+      "price": "138.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2123,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 57,
+      "repair_type": 1,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2129,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 58,
+      "repair_type": 12,
+      "price": "208.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2135,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 58,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2141,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 58,
+      "repair_type": 10,
+      "price": "260.7",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2147,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 58,
+      "repair_type": 1,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2153,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 58,
+      "repair_type": 11,
+      "price": "129.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2159,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 59,
+      "repair_type": 12,
+      "price": "310.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2165,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 59,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2171,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 59,
+      "repair_type": 10,
+      "price": "338.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2177,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 59,
+      "repair_type": 1,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2183,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 59,
+      "repair_type": 11,
+      "price": "129.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2189,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 60,
+      "repair_type": 12,
+      "price": "232.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2195,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 60,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2201,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 60,
+      "repair_type": 10,
+      "price": "282.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2207,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 60,
+      "repair_type": 1,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2213,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 60,
+      "repair_type": 11,
+      "price": "129.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2219,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 61,
+      "repair_type": 12,
+      "price": "118.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2225,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 61,
+      "repair_type": 8,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2231,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 61,
+      "repair_type": 10,
+      "price": "138.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2237,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 61,
+      "repair_type": 1,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2243,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 61,
+      "repair_type": 11,
+      "price": "119.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2249,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 62,
+      "repair_type": 12,
+      "price": "208.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2255,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 62,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2261,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 62,
+      "repair_type": 10,
+      "price": "250.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2267,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 62,
+      "repair_type": 1,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2273,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 62,
+      "repair_type": 11,
+      "price": "119.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2279,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 63,
+      "repair_type": 12,
+      "price": "317.9",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2285,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 63,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2291,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 63,
+      "repair_type": 1,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2297,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 63,
+      "repair_type": 11,
+      "price": "119.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2303,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 64,
+      "repair_type": 12,
+      "price": "274.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2309,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 64,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2315,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 64,
+      "repair_type": 10,
+      "price": "275.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2321,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 64,
+      "repair_type": 1,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2327,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 64,
+      "repair_type": 11,
+      "price": "119.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2333,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 65,
+      "repair_type": 12,
+      "price": "238.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2339,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 65,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2345,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 65,
+      "repair_type": 10,
+      "price": "239.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2351,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 65,
+      "repair_type": 1,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2357,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 65,
+      "repair_type": 11,
+      "price": "119.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2363,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 66,
+      "repair_type": 12,
+      "price": "295.9",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2369,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 66,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2375,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 66,
+      "repair_type": 1,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2381,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 66,
+      "repair_type": 11,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2387,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 67,
+      "repair_type": 12,
+      "price": "274.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2393,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 67,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2399,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 67,
+      "repair_type": 10,
+      "price": "275.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2405,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 67,
+      "repair_type": 1,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2411,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 67,
+      "repair_type": 11,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2417,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 66,
+      "repair_type": 10,
+      "price": "239.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2423,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 69,
+      "repair_type": 12,
+      "price": "202.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2429,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 69,
+      "repair_type": 8,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2435,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 69,
+      "repair_type": 1,
+      "price": "82.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2441,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 69,
+      "repair_type": 11,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2447,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 70,
+      "repair_type": 12,
+      "price": "178.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2453,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 70,
+      "repair_type": 8,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2459,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 70,
+      "repair_type": 1,
+      "price": "82.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2465,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 70,
+      "repair_type": 11,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2471,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 71,
+      "repair_type": 12,
+      "price": "279.9",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2477,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 71,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2483,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 71,
+      "repair_type": 1,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2489,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 71,
+      "repair_type": 11,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2495,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 72,
+      "repair_type": 12,
+      "price": "279.9",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2501,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 72,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2507,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 72,
+      "repair_type": 1,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2513,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 72,
+      "repair_type": 11,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2519,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 73,
+      "repair_type": 12,
+      "price": "259.9",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2525,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 73,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2531,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 73,
+      "repair_type": 1,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2537,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 73,
+      "repair_type": 11,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2543,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 74,
+      "repair_type": 12,
+      "price": "279.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2549,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 74,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2555,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 74,
+      "repair_type": 1,
+      "price": "79.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2561,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 74,
+      "repair_type": 11,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2567,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 75,
+      "repair_type": 12,
+      "price": "229.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2573,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 75,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2579,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 75,
+      "repair_type": 1,
+      "price": "79.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2585,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 75,
+      "repair_type": 11,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2591,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 76,
+      "repair_type": 12,
+      "price": "307.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2597,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 76,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2603,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 76,
+      "repair_type": 1,
+      "price": "79.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2609,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 76,
+      "repair_type": 11,
+      "price": "119.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2615,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 78,
+      "repair_type": 12,
+      "price": "289.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2621,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 78,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2627,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 78,
+      "repair_type": 1,
+      "price": "79.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2633,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 78,
+      "repair_type": 11,
+      "price": "119.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2639,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 79,
+      "repair_type": 12,
+      "price": "279.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2645,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 79,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2651,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 79,
+      "repair_type": 1,
+      "price": "79.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2657,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 80,
+      "repair_type": 12,
+      "price": "279.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2663,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 80,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2669,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 80,
+      "repair_type": 1,
+      "price": "79.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2675,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 82,
+      "repair_type": 12,
+      "price": "209.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2681,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 82,
+      "repair_type": 8,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2687,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 82,
+      "repair_type": 1,
+      "price": "79.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2693,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 83,
+      "repair_type": 12,
+      "price": "249.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2699,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 83,
+      "repair_type": 8,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2705,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 83,
+      "repair_type": 1,
+      "price": "69.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2711,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 83,
+      "repair_type": 11,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2717,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 85,
+      "repair_type": 12,
+      "price": "239.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2723,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 85,
+      "repair_type": 8,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2729,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 85,
+      "repair_type": 1,
+      "price": "69.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2735,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 85,
+      "repair_type": 11,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2741,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 86,
+      "repair_type": 12,
+      "price": "229.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2747,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 86,
+      "repair_type": 8,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2753,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 86,
+      "repair_type": 1,
+      "price": "69.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2759,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 86,
+      "repair_type": 11,
+      "price": "109.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2765,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 84,
+      "repair_type": 12,
+      "price": "249.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2771,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 84,
+      "repair_type": 8,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2777,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 84,
+      "repair_type": 1,
+      "price": "69.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2783,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 84,
+      "repair_type": 11,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2789,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 87,
+      "repair_type": 12,
+      "price": "229.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2795,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 87,
+      "repair_type": 8,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2801,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 87,
+      "repair_type": 1,
+      "price": "69.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2807,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 87,
+      "repair_type": 11,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2813,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 88,
+      "repair_type": 12,
+      "price": "219.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2819,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 88,
+      "repair_type": 8,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2825,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 88,
+      "repair_type": 1,
+      "price": "69.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2831,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 88,
+      "repair_type": 11,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2837,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 89,
+      "repair_type": 12,
+      "price": "142.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2843,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 89,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2849,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 89,
+      "repair_type": 1,
+      "price": "69.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2855,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 90,
+      "repair_type": 12,
+      "price": "186.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2861,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 90,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2867,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 90,
+      "repair_type": 1,
+      "price": "69.0",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2873,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 91,
+      "repair_type": 12,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2879,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 91,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2885,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 91,
+      "repair_type": 1,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2891,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 91,
+      "repair_type": 11,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2897,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 92,
+      "repair_type": 12,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2903,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 92,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2909,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 92,
+      "repair_type": 1,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2915,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 92,
+      "repair_type": 11,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2921,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 93,
+      "repair_type": 12,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2927,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 93,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2933,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 93,
+      "repair_type": 1,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2939,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 94,
+      "repair_type": 12,
+      "price": "94.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2945,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 94,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2951,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 94,
+      "repair_type": 1,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2957,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 94,
+      "repair_type": 11,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2963,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 95,
+      "repair_type": 12,
+      "price": "106.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2969,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 95,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2975,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 95,
+      "repair_type": 1,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2981,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 95,
+      "repair_type": 11,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2987,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 96,
+      "repair_type": 12,
+      "price": "106.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2993,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 96,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 2999,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 96,
+      "repair_type": 1,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3005,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 96,
+      "repair_type": 11,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3011,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 97,
+      "repair_type": 12,
+      "price": "106.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3017,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 97,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3023,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 97,
+      "repair_type": 1,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3029,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 97,
+      "repair_type": 11,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3035,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 98,
+      "repair_type": 12,
+      "price": "106.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3041,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 98,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3047,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 98,
+      "repair_type": 1,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3053,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 98,
+      "repair_type": 11,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3059,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 99,
+      "repair_type": 12,
+      "price": "106.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3065,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 99,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3071,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 99,
+      "repair_type": 1,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3077,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 99,
+      "repair_type": 11,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3083,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 100,
+      "repair_type": 12,
+      "price": "106.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3089,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 100,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3095,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 100,
+      "repair_type": 1,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3101,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 100,
+      "repair_type": 11,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3107,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 101,
+      "repair_type": 12,
+      "price": "106.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3113,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 102,
+      "repair_type": 12,
+      "price": "106.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3119,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 102,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3125,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 102,
+      "repair_type": 1,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3131,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 102,
+      "repair_type": 11,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3137,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 103,
+      "repair_type": 12,
+      "price": "118.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3143,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 103,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3149,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 103,
+      "repair_type": 1,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3155,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 104,
+      "repair_type": 12,
+      "price": "154.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3161,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 104,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3167,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 104,
+      "repair_type": 1,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3173,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 104,
+      "repair_type": 11,
+      "price": "119.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3179,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 105,
+      "repair_type": 12,
+      "price": "118.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3185,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 106,
+      "repair_type": 12,
+      "price": "118.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3191,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 105,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3197,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 106,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3203,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 105,
+      "repair_type": 1,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3209,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 106,
+      "repair_type": 1,
+      "price": "89.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3215,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 105,
+      "repair_type": 11,
+      "price": "119.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3221,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 106,
+      "repair_type": 11,
+      "price": "119.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3227,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 107,
+      "repair_type": 12,
+      "price": "154.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3233,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 107,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3239,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 107,
+      "repair_type": 1,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3245,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 107,
+      "repair_type": 11,
+      "price": "119.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3251,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 108,
+      "repair_type": 12,
+      "price": "175.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3257,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 108,
+      "repair_type": 8,
+      "price": "87.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3263,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 108,
+      "repair_type": 1,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3269,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 108,
+      "repair_type": 11,
+      "price": "119.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3275,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 109,
+      "repair_type": 12,
+      "price": "130.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3281,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 109,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3287,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 109,
+      "repair_type": 1,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3293,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 109,
+      "repair_type": 11,
+      "price": "119.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3299,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 110,
+      "repair_type": 12,
+      "price": "142.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3305,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 110,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3311,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 110,
+      "repair_type": 1,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3317,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 110,
+      "repair_type": 11,
+      "price": "129.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3323,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 111,
+      "repair_type": 12,
+      "price": "154.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3329,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 111,
+      "repair_type": 8,
+      "price": "76.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3335,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 111,
+      "repair_type": 1,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3341,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 111,
+      "repair_type": 11,
+      "price": "129.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3347,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 112,
+      "repair_type": 12,
+      "price": "154.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3353,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 112,
+      "repair_type": 8,
+      "price": "74.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3359,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 112,
+      "repair_type": 1,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3365,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 112,
+      "repair_type": 11,
+      "price": "129.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3371,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 113,
+      "repair_type": 12,
+      "price": "154.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3377,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 113,
+      "repair_type": 8,
+      "price": "74.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3383,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 113,
+      "repair_type": 1,
+      "price": "99.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3389,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 113,
+      "repair_type": 11,
+      "price": "129.99",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3395,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 115,
+      "repair_type": 12,
+      "price": "154.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3401,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 116,
+      "repair_type": 12,
+      "price": "166.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  },
+  {
+    "model": "price_list.pricelist",
+    "pk": 3407,
+    "fields": {
+      "store": 1,
+      "category": 2,
+      "brand": 2,
+      "device_model": 114,
+      "repair_type": 12,
+      "price": "142.8",
+      "status": "ACTIVE",
+      "created_at": "2026-02-04T21:52:58Z",
+      "updated_at": "2026-02-04T21:52:58Z"
+    }
+  }
+]
