@@ -1,0 +1,10 @@
+.git
+node_modules
+dist
+.env
+.env.local
+Dockerfile
+nginx.conf
+docker-compose*
+README.md
+Analysis.md

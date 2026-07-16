@@ -1,0 +1,65 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: mavgoose-backend
+    volumes:
+      - backend-data:/app
+      - backend-media:/app/media
+    environment:
+      - ALLOWED_HOSTS=localhost,127.0.0.1,backend
+      - CORS_ALLOWED_ORIGINS=http://localhost:5173,http://localhost
+      - DEBUG=True
+      - EMAIL_BACKEND=django.core.mail.backends.console.EmailBackend
+      - EMAIL_HOST=smtp.gmail.com
+      - EMAIL_PORT=587
+      - EMAIL_USE_TLS=True
+      - EMAIL_HOST_USER=admin@example.com
+      - EMAIL_HOST_PASSWORD=secret
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  ai-service:
+    build:
+      context: ./ai-codebase
+      dockerfile: Dockerfile
+    container_name: mavgoose-ai-service
+    volumes:
+      - ai-recordings:/app/recordings
+      - ai-cache:/app/cache
+    environment:
+      - API_BASE_URL=http://backend:8000
+      - STORE_ID=1
+      - ADMIN_EMAIL=admin@gmail.com
+      - ADMIN_PASSWORD=12345678
+      - STORE_NAME=Lynnhaven
+      - PUBLIC_URL=http://localhost:8001
+      - MANAGER_NUMBER=7578370990
+      - APPOINTMENT_LINK=https://www.ubreakifix.com/appointments/device-type
+      - AUDIO_URL=http://localhost:8001/recordings
+    ports:
+      - "8001:8000"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: mavgoose-frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  backend-data:
+  backend-media:
+  ai-recordings:
+  ai-cache:

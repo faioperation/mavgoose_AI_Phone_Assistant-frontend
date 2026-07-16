@@ -1,0 +1,10 @@
+.git
+__pycache__
+*.pyc
+.env
+.venv
+recordings/*
+cache/*
+Dockerfile
+docker-compose*
+README.md
